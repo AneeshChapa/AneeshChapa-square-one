@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+
+train.csv
+test.csv
+sample_submission.csv
+catboost_info/
